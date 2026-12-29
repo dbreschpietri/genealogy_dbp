@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ZkDdnAlONOdBP9rkrNowk0cxAXh6MbNNr0+/nQFQLnk=' 'sha256-Rq6Unbf+b0RRBRbmPWfHhkTTf7fb4PVPy662xLMPFiE='; style-src 'unsafe-inline'; connect-src 'self'; img-src data: blob:; base-uri 'none'; object-src 'none'; frame-src blob:; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-DDkKqgPGgfJRWx1HqOCipz81fYfC5MHtLAi1cyNqnQo=' 'sha256-Y4e8Vrq5wY9emkYKk14vbrjbycl6eWhNvRUJgSctRdA='; style-src 'unsafe-inline'; connect-src 'self'; img-src data: blob:; base-uri 'none'; object-src 'none'; frame-src blob:; form-action 'none'">
 <title>Racines · Archives familiales</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23173d36'/%3E%3Cpath d='M20 34V7m0 16Q8 23 8 12m12 11q12 0 12-11M11 33q9-12 18 0' fill='none' stroke='%23f2d6a5' stroke-width='2'/%3E%3C/svg%3E">
 <style id="portail">
@@ -80,7 +80,7 @@
 const el=id=>document.getElementById(id);
 const input=el('cle'), form=el('entree'), submit=el('ouvrir'), eye=el('voir'), notice=el('alerte');
 const utf=new TextEncoder(), base=new URL('./',location.href);
-const address='96f7cdd21cce8570669abf1d1754a907',salt=Uint8Array.from(atob('/n9ECeOMtNegH66N1UrVM4DHNmLEaL3p'),c=>c.charCodeAt(0));
+const address='886f95ca40a28ca5c884abe97e6b6939',salt=Uint8Array.from(atob('/n9ECeOMtNegH66N1UrVM4DHNmLEaL3p'),c=>c.charCodeAt(0));
 let opened=false;
 eye.onclick=()=>{const show=input.type==='password'; input.type=show?'text':'password';
 eye.setAttribute('aria-pressed',String(show)); eye.setAttribute('aria-label',(show?'Masquer':'Afficher')+' le mot de passe')};
